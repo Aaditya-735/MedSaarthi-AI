@@ -14,6 +14,8 @@ from app.ai.conversation import conversation_manager
 from app.services.followup_service import FollowupService
 from app.ai.profile import profile_manager
 from app.ai.report_memory import report_memory
+from app.rag.service import rag_service
+from app.rag.prompt import build_rag_instruction
 
 
 class ChatService:
@@ -47,6 +49,12 @@ class ChatService:
         profile = profile_manager.get_profile(session_id)
         last_report = report_memory.get(session_id)
 
+        # Retrieve trusted medical knowledge for grounding
+        rag_context, rag_results = rag_service.build_context(
+            user_message,
+            top_k=4
+        )
+
         # First user message
         if history.count("User:") <= 1:
         
@@ -57,6 +65,8 @@ class ChatService:
                 last_report=last_report
             )
 
+            prompt += build_rag_instruction(rag_context)
+
             if safety_manager.is_high_risk(user_message):
                 prompt += """
                 This may be a medical emergency.
@@ -65,6 +75,10 @@ class ChatService:
                 """
 
             response = self.gemini_client.generate_response(prompt)
+            response = rag_service.append_sources(
+                response,
+                rag_results
+            )
 
         # Follow-up message
         else:

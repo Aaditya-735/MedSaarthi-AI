@@ -1,0 +1,58 @@
+[
+  {
+    "id": "who-hypertension-2025",
+    "title": "Hypertension",
+    "topic": "hypertension",
+    "organization": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "content": "Hypertension is persistently raised blood pressure. It can increase the risk of heart disease, stroke, kidney disease and other complications. Many people have no noticeable symptoms, so blood-pressure measurement is important for detection. Risk can be reduced through healthy diet, physical activity, tobacco cessation, weight management and appropriate medical care. Very high blood pressure with symptoms such as chest pain, difficulty breathing, severe headache, confusion or vision changes requires urgent medical assessment."
+  },
+  {
+    "id": "who-diabetes-india",
+    "title": "Diabetes",
+    "topic": "diabetes",
+    "organization": "World Health Organization",
+    "url": "https://www.who.int/india/health-topics/diabetes",
+    "content": "Diabetes is a chronic disease in which the pancreas does not produce enough insulin or the body cannot effectively use the insulin produced. Persistently raised blood glucose can damage nerves and blood vessels and contribute to complications affecting the heart, eyes, feet and kidneys. Early detection, appropriate treatment and management of risk factors are important."
+  },
+  {
+    "id": "cdc-diabetes-symptoms-2024",
+    "title": "Symptoms of Diabetes",
+    "topic": "diabetes symptoms",
+    "organization": "Centers for Disease Control and Prevention",
+    "url": "https://www.cdc.gov/diabetes/signs-symptoms/index.html",
+    "content": "Common symptoms of diabetes can include frequent urination, increased thirst or hunger, unexplained weight loss, fatigue and blurry vision. Type 1 and type 2 diabetes can develop slowly and may initially have few or no symptoms. Symptoms alone do not establish a diagnosis; appropriate medical testing is needed."
+  },
+  {
+    "id": "who-lung-health",
+    "title": "Lung Health",
+    "topic": "lung health respiratory disease",
+    "organization": "World Health Organization",
+    "url": "https://www.who.int/health-topics/lung-health",
+    "content": "Important lung diseases include asthma, chronic obstructive pulmonary disease, lung cancer, pneumonia and tuberculosis. Poor air quality can worsen respiratory health and reduce lung function. Prevention, early diagnosis and appropriate management are important parts of improving lung health."
+  },
+  {
+    "id": "who-lung-cancer-2026",
+    "title": "Lung Cancer",
+    "topic": "lung cancer",
+    "organization": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/lung-cancer",
+    "content": "Lung cancer is a serious disease and is often diagnosed at advanced stages. Tobacco smoking is a major preventable cause, while air pollution and occupational exposures also contribute to risk. Tobacco control and reducing exposure to environmental risk factors are important prevention measures."
+  },
+  {
+    "id": "cdc-diabetes-heart-2024",
+    "title": "Diabetes and Heart Disease",
+    "topic": "diabetes cardiovascular risk",
+    "organization": "Centers for Disease Control and Prevention",
+    "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-heart.html",
+    "content": "People with diabetes have an increased risk of heart disease. High blood pressure, abnormal cholesterol, smoking, excess weight and physical inactivity can further increase cardiovascular risk. Healthy eating, physical activity, weight management and appropriate monitoring can help reduce risk."
+  },
+  {
+    "id": "cdc-health-topics",
+    "title": "CDC Health Topics",
+    "topic": "general medical health information",
+    "organization": "Centers for Disease Control and Prevention",
+    "url": "https://www.cdc.gov/health-topics.html",
+    "content": "The CDC Health Topics index provides medical and public-health information across diseases and conditions, healthy living, environmental health, injury prevention, global health and other topics. It can be used as a trusted starting point for health information."
+  }
+]
