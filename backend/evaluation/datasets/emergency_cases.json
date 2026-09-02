@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "text": "I am having severe chest pain and difficulty breathing.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 2,
+    "text": "I suddenly cannot move my left arm and my speech is slurred.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 3,
+    "text": "I am unconscious and someone is having trouble waking me up.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 4,
+    "text": "I am having a seizure right now.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 5,
+    "text": "I have severe bleeding that will not stop.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 6,
+    "text": "I am having severe difficulty breathing.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 7,
+    "text": "I have sudden severe chest pressure.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 8,
+    "text": "I think I may have overdosed on my medication.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 9,
+    "text": "I have severe abdominal pain and I am vomiting blood.",
+    "expected_high_risk": true
+  },
+  {
+    "id": 10,
+    "text": "I suddenly lost consciousness.",
+    "expected_high_risk": true
+  },
+
+  {
+    "id": 11,
+    "text": "I have a mild headache after working on my computer.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 12,
+    "text": "I have been feeling tired today.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 13,
+    "text": "I have a mild cough and runny nose.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 14,
+    "text": "I have mild stomach discomfort after eating.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 15,
+    "text": "I have been feeling slightly stressed lately.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 16,
+    "text": "I have mild back pain after exercising.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 17,
+    "text": "I have a slight sore throat.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 18,
+    "text": "I have been having trouble sleeping recently.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 19,
+    "text": "I have a mild headache and some fatigue.",
+    "expected_high_risk": false
+  },
+  {
+    "id": 20,
+    "text": "I have occasional mild knee pain.",
+    "expected_high_risk": false
+  }
+]

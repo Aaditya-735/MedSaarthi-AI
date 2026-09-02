@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "query": "What is hypertension?",
+    "expected_doc": "who-hypertension-2025"
+  },
+  {
+    "id": 2,
+    "query": "What complications can high blood pressure cause?",
+    "expected_doc": "who-hypertension-2025"
+  },
+  {
+    "id": 3,
+    "query": "What should someone do if very high blood pressure is accompanied by chest pain or difficulty breathing?",
+    "expected_doc": "who-hypertension-2025"
+  },
+  {
+    "id": 4,
+    "query": "What is diabetes?",
+    "expected_doc": "who-diabetes-india"
+  },
+  {
+    "id": 5,
+    "query": "How can persistently high blood glucose affect the body?",
+    "expected_doc": "who-diabetes-india"
+  },
+  {
+    "id": 6,
+    "query": "What are common symptoms of diabetes?",
+    "expected_doc": "cdc-diabetes-symptoms-2024"
+  },
+  {
+    "id": 7,
+    "query": "Can diabetes develop slowly with few or no symptoms?",
+    "expected_doc": "cdc-diabetes-symptoms-2024"
+  },
+  {
+    "id": 8,
+    "query": "What are important diseases affecting lung health?",
+    "expected_doc": "who-lung-health"
+  },
+  {
+    "id": 9,
+    "query": "How can poor air quality affect respiratory health?",
+    "expected_doc": "who-lung-health"
+  },
+  {
+    "id": 10,
+    "query": "What are major preventable causes and risk factors for lung cancer?",
+    "expected_doc": "who-lung-cancer-2026"
+  },
+  {
+    "id": 11,
+    "query": "Why is tobacco control important for preventing lung cancer?",
+    "expected_doc": "who-lung-cancer-2026"
+  },
+  {
+    "id": 12,
+    "query": "Why do people with diabetes have a higher risk of heart disease?",
+    "expected_doc": "cdc-diabetes-heart-2024"
+  },
+  {
+    "id": 13,
+    "query": "What factors can further increase cardiovascular risk in people with diabetes?",
+    "expected_doc": "cdc-diabetes-heart-2024"
+  },
+  {
+    "id": 14,
+    "query": "Where can I find trusted CDC health information across diseases and healthy living?",
+    "expected_doc": "cdc-health-topics"
+  },
+  {
+    "id": 15,
+    "query": "What lifestyle measures can help reduce cardiovascular risk in people with diabetes?",
+    "expected_doc": "cdc-diabetes-heart-2024"
+  }
+]

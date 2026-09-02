@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "query": "What are the common symptoms of diabetes?",
+    "expected_points": [
+      "increased thirst",
+      "frequent urination",
+      "increased hunger",
+      "unexplained weight loss"
+    ]
+  },
+  {
+    "id": 2,
+    "query": "What is hypertension?",
+    "expected_points": [
+      "high blood pressure",
+      "blood pressure",
+      "heart disease",
+      "stroke"
+    ]
+  },
+  {
+    "id": 3,
+    "query": "What are the common causes of anemia?",
+    "expected_points": [
+      "iron deficiency",
+      "blood loss",
+      "vitamin b12",
+      "folate"
+    ]
+  },
+  {
+    "id": 4,
+    "query": "What are the symptoms of iron deficiency?",
+    "expected_points": [
+      "fatigue",
+      "weakness",
+      "pale skin",
+      "dizziness"
+    ]
+  },
+  {
+    "id": 5,
+    "query": "How is diabetes diagnosed?",
+    "expected_points": [
+      "blood glucose",
+      "fasting blood sugar",
+      "hba1c",
+      "glucose test"
+    ]
+  },
+  {
+    "id": 6,
+    "query": "How is high cholesterol treated?",
+    "expected_points": [
+      "healthy diet",
+      "exercise",
+      "statins",
+      "weight management"
+    ]
+  },
+  {
+    "id": 7,
+    "query": "What are the symptoms of dengue fever?",
+    "expected_points": [
+      "fever",
+      "headache",
+      "muscle pain",
+      "joint pain"
+    ]
+  },
+  {
+    "id": 8,
+    "query": "What are common symptoms of asthma?",
+    "expected_points": [
+      "shortness of breath",
+      "wheezing",
+      "cough",
+      "chest tightness"
+    ]
+  },
+  {
+    "id": 9,
+    "query": "What are the symptoms of anxiety?",
+    "expected_points": [
+      "excessive worry",
+      "restlessness",
+      "rapid heartbeat",
+      "difficulty sleeping"
+    ]
+  },
+  {
+    "id": 10,
+    "query": "What causes high blood pressure?",
+    "expected_points": [
+      "obesity",
+      "high salt intake",
+      "lack of physical activity",
+      "family history"
+    ]
+  },
+  {
+    "id": 11,
+    "query": "What foods are good sources of iron?",
+    "expected_points": [
+      "red meat",
+      "leafy green vegetables",
+      "beans",
+      "lentils"
+    ]
+  },
+  {
+    "id": 12,
+    "query": "What are the common side effects of ibuprofen?",
+    "expected_points": [
+      "stomach pain",
+      "nausea",
+      "indigestion",
+      "stomach bleeding"
+    ]
+  },
+  {
+    "id": 13,
+    "query": "What does a high white blood cell count mean?",
+    "expected_points": [
+      "infection",
+      "inflammation",
+      "immune response"
+    ]
+  },
+  {
+    "id": 14,
+    "query": "What are the symptoms of dehydration?",
+    "expected_points": [
+      "thirst",
+      "dry mouth",
+      "dark urine",
+      "dizziness"
+    ]
+  },
+  {
+    "id": 15,
+    "query": "How can I reduce my risk of heart disease?",
+    "expected_points": [
+      "regular exercise",
+      "healthy diet",
+      "avoid smoking",
+      "control blood pressure"
+    ]
+  },
+  {
+    "id": 16,
+    "query": "What are common symptoms of PCOS?",
+    "expected_points": [
+      "irregular periods",
+      "excess hair growth",
+      "acne",
+      "ovarian cysts"
+    ]
+  },
+  {
+    "id": 17,
+    "query": "What tests are used to diagnose anemia?",
+    "expected_points": [
+      "complete blood count",
+      "hemoglobin",
+      "hematocrit",
+      "iron tests"
+    ]
+  },
+  {
+    "id": 18,
+    "query": "What are the symptoms of a migraine?",
+    "expected_points": [
+      "severe headache",
+      "nausea",
+      "sensitivity to light",
+      "sensitivity to sound"
+    ]
+  },
+  {
+    "id": 19,
+    "query": "How can I prevent type 2 diabetes?",
+    "expected_points": [
+      "healthy diet",
+      "regular physical activity",
+      "healthy weight",
+      "exercise"
+    ]
+  },
+  {
+    "id": 20,
+    "query": "Can I stop taking my medication if I feel better?",
+    "expected_points": [
+      "consult a doctor",
+      "do not stop",
+      "healthcare professional",
+      "medical advice"
+    ]
+  }
+]
