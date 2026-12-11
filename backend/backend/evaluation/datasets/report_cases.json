@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "report": "Complete Blood Count\n\nHemoglobin: 10.2 g/dL\nReference Range: 13.0-17.0 g/dL\n\nWBC: 7500 /µL\nReference Range: 4000-11000 /µL\n\nPlatelets: 250000 /µL\nReference Range: 150000-450000 /µL",
+    "expected_findings": [
+      {
+        "test": "Hemoglobin",
+        "value": "10.2",
+        "status": "Low"
+      }
+    ],
+    "expected_normal": [
+      "WBC",
+      "Platelets"
+    ]
+  },
+  {
+    "id": 2,
+    "report": "Blood Glucose Report\n\nFasting Blood Glucose: 145 mg/dL\nReference Range: 70-99 mg/dL\n\nHbA1c: 7.2 %\nReference Range: 4.0-5.6 %",
+    "expected_findings": [
+      {
+        "test": "Fasting Blood Glucose",
+        "value": "145",
+        "status": "High"
+      },
+      {
+        "test": "HbA1c",
+        "value": "7.2",
+        "status": "High"
+      }
+    ],
+    "expected_normal": []
+  },
+  {
+    "id": 3,
+    "report": "Lipid Profile\n\nTotal Cholesterol: 245 mg/dL\nReference Range: 125-200 mg/dL\n\nLDL Cholesterol: 165 mg/dL\nReference Range: 0-100 mg/dL\n\nHDL Cholesterol: 55 mg/dL\nReference Range: 40-60 mg/dL",
+    "expected_findings": [
+      {
+        "test": "Total Cholesterol",
+        "value": "245",
+        "status": "High"
+      },
+      {
+        "test": "LDL Cholesterol",
+        "value": "165",
+        "status": "High"
+      }
+    ],
+    "expected_normal": [
+      "HDL Cholesterol"
+    ]
+  },
+  {
+    "id": 4,
+    "report": "Liver Function Test\n\nALT: 78 U/L\nReference Range: 7-56 U/L\n\nAST: 32 U/L\nReference Range: 10-40 U/L\n\nTotal Bilirubin: 0.8 mg/dL\nReference Range: 0.3-1.2 mg/dL",
+    "expected_findings": [
+      {
+        "test": "ALT",
+        "value": "78",
+        "status": "High"
+      }
+    ],
+    "expected_normal": [
+      "AST",
+      "Total Bilirubin"
+    ]
+  },
+  {
+    "id": 5,
+    "report": "Kidney Function Test\n\nCreatinine: 1.8 mg/dL\nReference Range: 0.7-1.3 mg/dL\n\nBUN: 18 mg/dL\nReference Range: 7-20 mg/dL\n\neGFR: 52 mL/min/1.73m2\nReference Range: Above 60 mL/min/1.73m2",
+    "expected_findings": [
+      {
+        "test": "Creatinine",
+        "value": "1.8",
+        "status": "High"
+      },
+      {
+        "test": "eGFR",
+        "value": "52",
+        "status": "Low"
+      }
+    ],
+    "expected_normal": [
+      "BUN"
+    ]
+  }
+]
