@@ -27,6 +27,18 @@ class ConversationManager:
 
         return context
 
+    def count_user_messages(self, session_id: str) -> int:
+        """Number of user turns stored for this session.
+
+        Counting structured messages is more reliable than searching the
+        flattened history string for "User:", which also matches text that
+        appears inside an assistant reply.
+        """
+        return sum(
+            1 for chat in self.history.get(session_id, [])
+            if chat["role"] == "User"
+        )
+
     def clear(self, session_id: str):
         self.history.pop(session_id, None)
 

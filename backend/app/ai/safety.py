@@ -43,6 +43,7 @@ class SafetyManager:
 
             # Suicide
             "suicide",
+            "suicidal",
             "kill myself",
             "end my life",
             "want to die",
@@ -51,6 +52,11 @@ class SafetyManager:
             # Poisoning
             "poison",
             "overdose",
+
+            # Heat emergencies
+            "heatstroke",
+            "heat stroke",
+            "sunstroke",
 
             # Seizure
             "seizure",
@@ -110,8 +116,14 @@ class SafetyManager:
         if not text:
             return False
 
-        # Normalize text
-        text = text.lower().strip()
+        # Normalize text. Phone keyboards type curly apostrophes, so
+        # "can\u2019t breathe" must still match "can't breathe".
+        text = (
+            text.lower()
+            .replace("\u2019", "'")
+            .replace("\u2018", "'")
+            .strip()
+        )
 
         # ---------------------------------------------
         # STEP 1: Direct keyword matching
