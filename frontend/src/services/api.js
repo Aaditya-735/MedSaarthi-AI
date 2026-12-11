@@ -1,14 +1,17 @@
 import axios from "axios";
+import { getSessionId } from "./session";
 
 const API = axios.create({
-    baseURL: "https://medsaarthi-ai-backend.onrender.com",
+    baseURL:
+        import.meta.env.VITE_API_URL ||
+        "https://medsaarthi-ai-backend.onrender.com",
 });
 
 export const analyzeReport = async (file) => {
 
     const formData = new FormData();
 
-    formData.append("session_id", "frontend-session");
+    formData.append("session_id", getSessionId());
     formData.append("file", file);
 
     const response = await API.post(
@@ -28,7 +31,7 @@ export const analyzeReport = async (file) => {
 
 export const sendChatMessage = async (message) => {
     const response = await API.post("/chat", {
-        session_id: "frontend-session",
+        session_id: getSessionId(),
         message: message,
     });
 
